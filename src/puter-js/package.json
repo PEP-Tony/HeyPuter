@@ -1,6 +1,6 @@
 {
     "name": "@heyputer/puter.js",
-    "version": "2.4.2",
+    "version": "2.5.0",
     "description": "Puter.js - A JavaScript library for interacting with Puter services.",
     "homepage": "https://docs.puter.com",
     "main": "src/index.js",
@@ -38,7 +38,7 @@
         "test:e2e:report": "playwright show-report",
         "playwright:install": "playwright install chromium",
         "build": "webpack && { echo \"// Copyright 2024-present Puter Technologies Inc. All rights reserved.\"; echo \"// Generated on $(date '+%Y-%m-%d %H:%M')\n\"; cat ./dist/puter.js; } > temp && mv temp ./dist/puter.js",
-        "prepublishOnly": "npm run build && mv dist/puter.js dist/puter.cjs && npm version patch"
+        "prepublishOnly": "npm run build && mv dist/puter.js dist/puter.cjs && npm version minor"
     },
     "author": "Puter Technologies Inc.",
     "license": "Apache-2.0",
